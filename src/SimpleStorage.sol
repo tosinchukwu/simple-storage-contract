@@ -1,8 +1,7 @@
 //SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-contract SimpleStorage{
-
+contract SimpleStorage {
     uint256 private storedValue;
 
     function set(uint256 value) public {
@@ -11,5 +10,5 @@ contract SimpleStorage{
 
     function get() public view returns (uint256) {
         return storedValue;
-        }
+    }
 }

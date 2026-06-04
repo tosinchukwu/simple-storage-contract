@@ -7,8 +7,8 @@ import "../src/SimpleStorage.sol";
 contract DeploySimpleStorage is Script {
     function run() external {
         vm.startBroadcast();
-	new SimpleStorage();
-	vm.stopBroadcast();
+        new SimpleStorage();
+        vm.stopBroadcast();
     }
 }
 
